@@ -1,0 +1,5 @@
+.DS_Store
+# 只在本机画图、做音乐时用的脚本
+tools/*
+!tools/check.mjs
+!tools/notes-map.mjs
